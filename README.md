@@ -65,7 +65,7 @@ Here are some screenshots of the application in action:
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/kstij/CadGPT.git
+git clone
 cd CadGPT
 pip install -r requirements.txt
 python app.py
@@ -121,15 +121,3 @@ Try these prompts to get started:
 - CUDA-compatible GPU (optional, but recommended for GPU acceleration)
 - 4GB+ RAM
 - 3GB+ free disk space
-
-## 📄 License
-
-This project builds upon OpenAI's Point-E system. Please check the original Point-E license for usage terms.
-
-## 🤝 Contributing
-
-Feel free to submit issues and enhancement requests!
-
----
-
-**Enjoy creating 3D models from your imagination! 🎨✨**s
